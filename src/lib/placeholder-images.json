@@ -1,0 +1,9 @@
+{
+  "homePageHero": {
+    "src": "https://picsum.photos/seed/homeservices/600/400",
+    "width": 600,
+    "height": 400,
+    "alt": "A collection of tools for home services.",
+    "hint": "home services tools"
+  }
+}
