@@ -22,7 +22,7 @@ export default function TermsPage() {
               Harivant Home Services
             </h2>
             <p className="mt-2 text-muted-foreground">
-              Effective Date: [Insert Date Here]
+              Effective Date: 01 January 2026
             </p>
 
             <h3 className="text-xl font-semibold mt-8 border-b pb-2">
@@ -146,7 +146,7 @@ export default function TermsPage() {
               Harivant Home Services
             </h2>
             <p className="mt-2 text-muted-foreground">
-              प्रभावी तिथि (Effective Date): [यहाँ तारीख डालें]
+              प्रभावी तिथि (Effective Date): 01 जनवरी 2026
             </p>
 
             <h3 className="text-xl font-semibold mt-8 border-b pb-2">

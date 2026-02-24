@@ -23,7 +23,7 @@ export default function PrivacyPage() {
               Harivant Home Services
             </h2>
             <p className="mt-2 text-muted-foreground">
-              Effective Date: (1/1/2026)
+              Effective Date: 01 January 2026
             </p>
             <p className="mt-4 text-muted-foreground">
               Harivant Home Services respects your privacy. This Privacy Policy
@@ -147,7 +147,7 @@ export default function PrivacyPage() {
               at the email address below:
             </p>
             <p className="mt-2 text-muted-foreground">
-              📧 Email: (Enter your official support email here)
+              📧 Email: harivant77@gmail.com
             </p>
             <p className="mt-4 text-muted-foreground">
               Upon receiving a data deletion request, the data will be deleted
@@ -180,7 +180,7 @@ export default function PrivacyPage() {
               Policy, you can contact us:
             </p>
             <p className="mt-2 text-muted-foreground">
-              📧 Email: (harivant77@gmail.com)
+              📧 Email: harivant77@gmail.com
             </p>
           </>
         ) : (
@@ -190,7 +190,7 @@ export default function PrivacyPage() {
               Harivant Home Services
             </h2>
             <p className="mt-2 text-muted-foreground">
-              Effective Date: (1/1/2026)
+              Effective Date: 01 January 2026
             </p>
             <p className="mt-4 text-muted-foreground">
               Harivant Home Services आपकी privacy का सम्मान करता है। यह Privacy
@@ -320,7 +320,7 @@ export default function PrivacyPage() {
               गए ई-मेल पते पर संपर्क कर सकता है:
             </p>
             <p className="mt-2 text-muted-foreground">
-              📧 Email: (यहाँ अपना official support email डालना)
+              📧 Email: harivant77@gmail.com
             </p>
             <p className="mt-4 text-muted-foreground">
               डेटा हटाने का अनुरोध प्राप्त होने पर, उचित सत्यापन के बाद डेटा हटा
@@ -352,7 +352,7 @@ export default function PrivacyPage() {
               संपर्क कर सकते हैं:
             </p>
             <p className="mt-2 text-muted-foreground">
-              📧 Email: (harivant77@gmail.com)
+              📧 Email: harivant77@gmail.com
             </p>
           </>
         )}
