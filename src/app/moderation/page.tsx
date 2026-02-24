@@ -4,7 +4,7 @@ import { useState } from 'react';
 export default function ModerationPage() {
   const [lang, setLang] = useState<'en' | 'hi'>('en');
   return (
-    <main className="bg-background text-foreground">
+    <div className="bg-background text-foreground py-8">
       <div className="container mx-auto p-4 md:p-8 max-w-4xl">
         <div className="flex justify-end mb-4">
           <button
@@ -217,6 +217,6 @@ export default function ModerationPage() {
           </>
         )}
       </div>
-    </main>
+    </div>
   );
 }

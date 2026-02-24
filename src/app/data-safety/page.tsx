@@ -5,7 +5,7 @@ export default function DataSafetyPage() {
   const [lang, setLang] = useState<'en' | 'hi'>('en');
 
   return (
-    <main className="bg-background text-foreground">
+    <div className="bg-background text-foreground py-8">
       <div className="container mx-auto p-4 md:p-8 max-w-4xl">
         <div className="flex justify-end mb-4">
           <button
@@ -79,7 +79,9 @@ export default function DataSafetyPage() {
             <ul className="list-disc list-inside mt-4 space-y-2 text-muted-foreground">
               <li>Server-side authentication is implemented.</li>
               <li>Admin login is secured.</li>
-              <li>Every profile is verified before being made public.</li>
+              <li>
+                Every profile is verified before being made public.
+              </li>
               <li>
                 Technical security measures are adopted to prevent unauthorized
                 access.
@@ -213,6 +215,6 @@ export default function DataSafetyPage() {
           </>
         )}
       </div>
-    </main>
+    </div>
   );
 }
